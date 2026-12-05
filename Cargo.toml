@@ -1,0 +1,13 @@
+[package]
+name = "vultrite-wasm-template"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+vultrite-plugin-api-v0_2 = { git = "https://github.com/VultriteMC/Vultrite.git", rev = "de3a2d71f14bc2833daea1898c91bf79cd536a09" }
+
+[workspace]
